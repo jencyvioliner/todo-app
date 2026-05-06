@@ -1,0 +1,154 @@
+/* 🌐 Body */
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+/* 📦 Container */
+.container {
+  width: 600px;
+  margin: 80px auto;
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* 📝 Heading */
+.one {
+  margin-bottom: 20px;
+}
+
+/* ⌨️ Input */
+input {
+  width: 65%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+/* ➕ Add Button */
+button {
+  padding: 10px 15px;
+  margin: 5px;
+  border: none;
+  background: #28a745;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #218838;
+}
+
+/* 📊 Table */
+table {
+  width: 100%;
+  margin-top: 20px;
+  border-collapse: collapse;
+}
+
+/* 🟦 Table Header */
+th {
+  background: #333;
+  color: white;
+  padding: 10px;
+}
+
+/* 🟩 Table Data */
+td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+/* ✨ Row Hover */
+tr:hover {
+  background: #f1f1f1;
+}
+
+/* ✏️ Edit Button (2nd column) */
+td:nth-child(2) button {
+  background: #007bff;
+}
+
+td:nth-child(2) button:hover {
+  background: #0056b3;
+}
+
+/* ❌ Delete Button (3rd column) */
+td:nth-child(3) button {
+  background: red;
+}
+
+td:nth-child(3) button:hover {
+  background: darkred;
+}
+
+/* ✔️ Completed Task */
+.completed {
+  text-decoration: line-through;
+  color: gray;
+}
+/* 🌙 Dark Mode Styles */
+.dark {
+  background: #121212;
+  color: #ffffff;
+}
+
+/* Container */
+.dark .container {
+  background: #1e1e1e;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.1);
+}
+
+/* Input */
+.dark input {
+  background: #333;
+  color: white;
+  border: 1px solid #555;
+}
+
+/* Table */
+.dark table {
+  color: white;
+}
+
+/* Table header */
+.dark th {
+  background: #222;
+}
+
+/* Table rows */
+.dark td {
+  border-bottom: 1px solid #444;
+}
+
+/* Hover */
+.dark tr:hover {
+  background: #2a2a2a;
+}
+
+/* Buttons */
+.dark button {
+  opacity: 0.9;
+}
+/* 🔝 Top bar layout */
+.top-bar {
+  display: flex;
+  align-items: center;
+}
+
+/* 🌙 Push dark button to right */
+.dark-btn {
+  margin-left: auto;
+  float: right;
+  background: #7256a9;
+}
+
+.dark-btn:hover {
+  background: #263f74;
+}
